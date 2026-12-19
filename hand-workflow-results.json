@@ -1,0 +1,29 @@
+{
+  "passed": 21,
+  "checks": [
+    "Delayed inference results cannot acquire a load and explain the camera delay",
+    "Practice recognizes pointing, pinching and open palm through the real decoder without changing the experiment",
+    "A loose fist returns a carried load without changing setup or placing it accidentally",
+    "Pre-closed pinch acquires; tremor, one-frame release and brief occlusion preserve the load through docking",
+    "A missing piston hand freezes travel, resumes without a jump, and an open palm pauses immediately",
+    "Clipping the aiming finger out of the camera pauses physical travel",
+    "Two-finger gesture enters and exits orbit mode once per pose; holding it cannot keep toggling modes",
+    "Steady and quick dwell modes are selectable without changing experiment settings",
+    "Tracking loss cancels a load placement and does not advance the experiment",
+    "Index-only load placement, separate valve and sensor steps require three deliberate actions",
+    "Losing the driving hand immediately stops further piston travel",
+    "Hands-only completed ideal stroke records 30 cm input, 3 cm lift, pressure and force readings",
+    "Pinch-operated repeat with seal friction adds 65 N and preserves matched comparison readings",
+    "A held settings gesture changes area ratio once",
+    "Explore mode gives one-pinch orbit and a deliberate hands-only return to experiment mode",
+    "English translation preserves both notebook readings",
+    "Stopping the camera closes the stream",
+    "Mouse placement and piston control work; pointer cancellation freezes physical travel",
+    "Keyboard pickup and docking select the 500 kg load through the same placement rules",
+    "Two touch contacts pan and zoom without modifying the apparatus",
+    "Piston heads stay inside their cylinders and external pad and platform clear the cylinder rims throughout the stroke"
+  ],
+  "limits": [
+    "Camera packets, DOM bounds and Canvas2D are simulated. Tests execute real decoder, state machines, physics and projected scene geometry. Human webcam accuracy and real browser layout are unverified."
+  ]
+}
